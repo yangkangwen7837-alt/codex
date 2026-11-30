@@ -1,6 +1,6 @@
 {
-  "as_of": "20261127",
-  "regime": "Risk Off",
+  "as_of": "20261130",
+  "regime": "Neutral",
   "universe": 5911,
   "scored": 6552,
   "watchlist_rows": 100,
@@ -10,33 +10,33 @@
     "B": 20
   },
   "stages": {
-    "TURNAROUND_CONFIRMED": 10,
-    "EARLY_REVERSAL": 5,
-    "ACCELERATION": 3,
-    "FUNDAMENTAL_WATCH": 2
+    "TURNAROUND_CONFIRMED": 11,
+    "EARLY_REVERSAL": 6,
+    "ACCELERATION": 2,
+    "DISCOVERED": 1
   },
-  "kill_alerts_in_pool": 10,
-  "kill_alerts_market_wide": 5257,
+  "kill_alerts_in_pool": 8,
+  "kill_alerts_market_wide": 5197,
   "top_industries": [
     {
       "industry_name": "非银金融",
-      "ods": 85.71758110467788
+      "ods": 88.0149130454733
     },
     {
-      "industry_name": "煤炭",
-      "ods": 73.70316147412922
+      "industry_name": "电子",
+      "ods": 73.89995870233561
     },
     {
       "industry_name": "交通运输",
-      "ods": 73.01055050087308
+      "ods": 69.95482035515991
+    },
+    {
+      "industry_name": "煤炭",
+      "ods": 65.29552149772863
     },
     {
       "industry_name": "石油石化",
-      "ods": 72.68389853873725
-    },
-    {
-      "industry_name": "美容护理",
-      "ods": 67.1115614373679
+      "ods": 64.54088468774377
     }
   ]
 }
