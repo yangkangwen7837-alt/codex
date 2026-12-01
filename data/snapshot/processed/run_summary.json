@@ -1,5 +1,5 @@
 {
-  "as_of": "20261130",
+  "as_of": "20261201",
   "regime": "Neutral",
   "universe": 5911,
   "scored": 6552,
@@ -13,30 +13,30 @@
     "TURNAROUND_CONFIRMED": 11,
     "EARLY_REVERSAL": 6,
     "ACCELERATION": 2,
-    "DISCOVERED": 1
+    "FUNDAMENTAL_WATCH": 1
   },
   "kill_alerts_in_pool": 8,
-  "kill_alerts_market_wide": 5197,
+  "kill_alerts_market_wide": 5262,
   "top_industries": [
     {
       "industry_name": "非银金融",
-      "ods": 88.0149130454733
+      "ods": 86.28390762463343
     },
     {
       "industry_name": "电子",
-      "ods": 73.89995870233561
+      "ods": 75.34257697947214
     },
     {
       "industry_name": "交通运输",
-      "ods": 69.95482035515991
+      "ods": 67.78652859237536
     },
     {
       "industry_name": "煤炭",
-      "ods": 65.29552149772863
+      "ods": 64.33267961876832
     },
     {
-      "industry_name": "石油石化",
-      "ods": 64.54088468774377
+      "industry_name": "有色金属",
+      "ods": 63.45603005865103
     }
   ]
 }
