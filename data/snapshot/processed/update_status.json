@@ -1,8 +1,8 @@
 {
-  "state": "running",
+  "state": "done",
   "trigger": "windows-task",
   "started_at": "2026-12-07T09:10:21+08:00",
-  "finished_at": null,
+  "finished_at": "2026-12-07T09:18:18+08:00",
   "steps": [
     {
       "key": "fetch",
@@ -14,13 +14,18 @@
     {
       "key": "daily",
       "label": "全链路跑批",
-      "state": "running"
+      "state": "done",
+      "detail": "市场 Risk Off；观察池 100 只 / 重点 20 只 / 早期线索 20 只",
+      "seconds": 382.6
     },
     {
       "key": "flicker",
       "label": "观察池闪烁率跟踪",
-      "state": "pending"
+      "state": "done",
+      "detail": "观察池历史 42 个交易日；闪烁率 43%",
+      "seconds": 2.5
     }
   ],
-  "message": "正在执行：全链路跑批"
+  "message": "更新完成",
+  "seconds": 477.2
 }
