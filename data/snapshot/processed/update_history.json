@@ -2,14 +2,6 @@
   {
     "state": "done",
     "trigger": "windows-task",
-    "started_at": "2026-11-19T16:30:01+08:00",
-    "finished_at": "2026-11-19T16:32:13+08:00",
-    "seconds": 132.1,
-    "message": "更新完成"
-  },
-  {
-    "state": "done",
-    "trigger": "windows-task",
     "started_at": "2026-11-19T19:00:00+08:00",
     "finished_at": "2026-11-19T19:01:25+08:00",
     "seconds": 84.6,
@@ -237,6 +229,14 @@
     "started_at": "2026-12-03T16:30:01+08:00",
     "finished_at": "2026-12-03T16:33:32+08:00",
     "seconds": 210.8,
+    "message": "更新完成"
+  },
+  {
+    "state": "done",
+    "trigger": "windows-task",
+    "started_at": "2026-12-04T11:00:09+08:00",
+    "finished_at": "2026-12-04T11:03:02+08:00",
+    "seconds": 173.2,
     "message": "更新完成"
   }
 ]
