@@ -1,43 +1,44 @@
 {
-  "as_of": "20261207",
+  "as_of": "20261208",
   "regime": "Risk Off",
   "universe": 5911,
-  "scored": 6554,
+  "scored": 6555,
   "watchlist_rows": 100,
   "ranking_rows": 20,
   "early_rows": 20,
   "grades": {
-    "B": 20
+    "B": 19,
+    "A": 1
   },
   "stages": {
-    "TURNAROUND_CONFIRMED": 12,
-    "EARLY_REVERSAL": 3,
-    "ACCELERATION": 2,
-    "PRICE_CONFIRMED": 2,
-    "FUNDAMENTAL_WATCH": 1
+    "TURNAROUND_CONFIRMED": 11,
+    "EARLY_REVERSAL": 5,
+    "FUNDAMENTAL_WATCH": 2,
+    "ACCELERATION": 1,
+    "PRICE_CONFIRMED": 1
   },
-  "kill_alerts_in_pool": 10,
-  "kill_alerts_market_wide": 5265,
+  "kill_alerts_in_pool": 7,
+  "kill_alerts_market_wide": 5172,
   "top_industries": [
     {
       "industry_name": "非银金融",
-      "ods": 81.5255148532896
+      "ods": 81.45215887892988
     },
     {
       "industry_name": "电子",
-      "ods": 74.34767632586112
-    },
-    {
-      "industry_name": "煤炭",
-      "ods": 73.35123018042646
+      "ods": 72.76952545611721
     },
     {
       "industry_name": "交通运输",
-      "ods": 70.29216329506104
+      "ods": 72.43674416488466
+    },
+    {
+      "industry_name": "煤炭",
+      "ods": 72.29723372309932
     },
     {
       "industry_name": "石油石化",
-      "ods": 67.07453982139603
+      "ods": 70.81866781928204
     }
   ]
 }
