@@ -1,9 +1,9 @@
 {
-  "days": 44,
-  "last_date": "20261208",
-  "overlap": 0.9116279069767441,
-  "flicker": 0.44375,
-  "avg_run": 9.166666666666666,
+  "days": 45,
+  "last_date": "20261209",
+  "overlap": 0.9122727272727271,
+  "flicker": 0.4403292181069959,
+  "avg_run": 9.25925925925926,
   "conclusive": true,
   "baseline": 0.84
 }

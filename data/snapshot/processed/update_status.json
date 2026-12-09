@@ -1,24 +1,31 @@
 {
-  "state": "running",
+  "state": "done",
   "trigger": "windows-task",
-  "started_at": "2026-12-09T14:49:27+08:00",
-  "finished_at": null,
+  "started_at": "2026-12-09T16:30:00+08:00",
+  "finished_at": "2026-12-09T16:32:00+08:00",
   "steps": [
     {
       "key": "fetch",
       "label": "增量抓数",
-      "state": "running"
+      "state": "done",
+      "detail": "交易日 711 天，最新 20261209，缺失项 0 条",
+      "seconds": 18.2
     },
     {
       "key": "daily",
       "label": "全链路跑批",
-      "state": "pending"
+      "state": "done",
+      "detail": "市场 Neutral；观察池 100 只 / 重点 20 只 / 早期线索 20 只",
+      "seconds": 99.5
     },
     {
       "key": "flicker",
       "label": "观察池闪烁率跟踪",
-      "state": "pending"
+      "state": "done",
+      "detail": "观察池历史 45 个交易日；闪烁率 44%",
+      "seconds": 2.2
     }
   ],
-  "message": "正在执行：增量抓数"
+  "message": "更新完成",
+  "seconds": 120.0
 }

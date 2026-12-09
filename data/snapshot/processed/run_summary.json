@@ -1,6 +1,6 @@
 {
-  "as_of": "20261208",
-  "regime": "Risk Off",
+  "as_of": "20261209",
+  "regime": "Neutral",
   "universe": 5911,
   "scored": 6555,
   "watchlist_rows": 100,
@@ -11,34 +11,33 @@
     "A": 1
   },
   "stages": {
-    "TURNAROUND_CONFIRMED": 11,
-    "EARLY_REVERSAL": 5,
-    "FUNDAMENTAL_WATCH": 2,
+    "TURNAROUND_CONFIRMED": 12,
+    "EARLY_REVERSAL": 6,
     "ACCELERATION": 1,
-    "PRICE_CONFIRMED": 1
+    "FUNDAMENTAL_WATCH": 1
   },
-  "kill_alerts_in_pool": 7,
-  "kill_alerts_market_wide": 5172,
+  "kill_alerts_in_pool": 10,
+  "kill_alerts_market_wide": 5293,
   "top_industries": [
     {
       "industry_name": "非银金融",
-      "ods": 81.45215887892988
-    },
-    {
-      "industry_name": "电子",
-      "ods": 72.76952545611721
-    },
-    {
-      "industry_name": "交通运输",
-      "ods": 72.43674416488466
+      "ods": 81.145388459791
     },
     {
       "industry_name": "煤炭",
-      "ods": 72.29723372309932
+      "ods": 73.42303498409814
+    },
+    {
+      "industry_name": "电子",
+      "ods": 72.50822353475692
+    },
+    {
+      "industry_name": "交通运输",
+      "ods": 71.28409813721035
     },
     {
       "industry_name": "石油石化",
-      "ods": 70.81866781928204
+      "ods": 70.83121308496138
     }
   ]
 }

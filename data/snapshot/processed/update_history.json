@@ -1,29 +1,5 @@
 [
   {
-    "state": "failed",
-    "trigger": "windows-task",
-    "started_at": "2026-11-23T16:30:00+08:00",
-    "finished_at": "2026-11-23T16:30:51+08:00",
-    "seconds": 50.6,
-    "message": "更新失败：MemoryError: Unable to allocate 15.2 MiB for an array with shape (10, 198820) and data type float64"
-  },
-  {
-    "state": "done",
-    "trigger": "windows-task",
-    "started_at": "2026-11-23T16:45:02+08:00",
-    "finished_at": "2026-11-23T16:46:28+08:00",
-    "seconds": 86.9,
-    "message": "更新完成"
-  },
-  {
-    "state": "done",
-    "trigger": "windows-task",
-    "started_at": "2026-11-23T21:05:28+08:00",
-    "finished_at": "2026-11-23T21:07:54+08:00",
-    "seconds": 146.6,
-    "message": "更新完成"
-  },
-  {
     "state": "done",
     "trigger": "windows-task",
     "started_at": "2026-11-24T08:30:00+08:00",
@@ -237,6 +213,30 @@
     "started_at": "2026-12-08T09:07:07+08:00",
     "finished_at": "2026-12-08T09:12:33+08:00",
     "seconds": 325.3,
+    "message": "更新完成"
+  },
+  {
+    "state": "failed",
+    "trigger": "windows-task",
+    "started_at": "2026-12-09T14:49:27+08:00",
+    "finished_at": "2026-12-09T14:56:44+08:00",
+    "seconds": 436.6,
+    "message": "更新失败：MemoryError: Unable to allocate 1.51 MiB for an array with shape (198302,) and data type float64"
+  },
+  {
+    "state": "done",
+    "trigger": "windows-task",
+    "started_at": "2026-12-09T15:00:03+08:00",
+    "finished_at": "2026-12-09T15:02:51+08:00",
+    "seconds": 168.6,
+    "message": "更新完成"
+  },
+  {
+    "state": "done",
+    "trigger": "windows-task",
+    "started_at": "2026-12-09T16:30:00+08:00",
+    "finished_at": "2026-12-09T16:32:00+08:00",
+    "seconds": 120.0,
     "message": "更新完成"
   }
 ]
